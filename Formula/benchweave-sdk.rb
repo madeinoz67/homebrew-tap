@@ -5,8 +5,8 @@
 class BenchweaveSdk < Formula
   desc "Offline authoring and conformance tools for BenchWeave OTDP device plugins"
   homepage "https://github.com/madeinoz67/benchweave-sdk"
-  url "https://files.pythonhosted.org/packages/a3/f7/4628dd46f378d0ecf75ed64e43e4e005b23747850ebdbd289cd2b5b6c521/benchweave_sdk-0.24.0.tar.gz"
-  sha256 "2cbb69e6d1dc0c485567b5ffb185422516ab3f8d25f6531cbf0983327ee7ac4d"
+  url "https://files.pythonhosted.org/packages/1c/4b/9d0ff43848e1a00e59baccf8facbadd39374e2f0d45bec52d53f35c61c4f/benchweave_sdk-0.26.0.tar.gz"
+  sha256 "45dfd78cda1d2771722bd0513c6b3b66020b14651f001e1dcf615cc6851fbb52"
   license "MIT"
 
   livecheck do
